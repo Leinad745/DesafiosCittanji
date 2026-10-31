@@ -1,0 +1,6 @@
+
+if [[ -r /etc/motd ]]; then
+  printf '%s\n' "$(</etc/motd)"
+fi
+
+PS1='CTI-Admin:\w\$ '
