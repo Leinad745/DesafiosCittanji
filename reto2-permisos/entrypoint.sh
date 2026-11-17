@@ -2,7 +2,7 @@
 # Genera una flag nueva en cada arranque y luego baja a usuario operaciones.
 # El orden importa: sin DAC_OVERRIDE, root no puede entrar a boveda una vez que tiene modo 000.
 set -e
-FLAG="CTI{$(cat /proc/sys/kernel/random/uuid)}"
+FLAG="CTI{5in-p3rm1505-$(cat /proc/sys/kernel/random/uuid | head -c 5)}"
 echo "$FLAG" > /home/operaciones/boveda/flag.txt
 chmod 000 /home/operaciones/boveda/flag.txt
 chown operaciones:operaciones /home/operaciones/boveda/flag.txt
